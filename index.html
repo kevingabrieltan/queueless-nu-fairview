@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1120">
+    <meta name="description" content="QueueLess - NU Fairview Student Appointment Request">
+    <title>QueueLess | NU Fairview</title>
+    <link rel="icon" href="nu.png">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="page-shell">
+
+        <header class="navbar">
+            <a href="#" class="brand">
+                <img src="nu.png" alt="NU Logo" class="brand-logo"
+                     onerror="this.style.display='none'">
+                <div class="brand-text">
+                    <span class="brand-name">QueueLess<span>.</span></span>
+                    <span class="brand-subtitle">NATIONAL UNIVERSITY FAIRVIEW</span>
+                </div>
+            </a>
+
+            <div class="header-label">
+                <span class="status-dot"></span>
+                STUDENT SERVICE PORTAL
+            </div>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    STUDENT SERVICES
+                </div>
+
+                <h1>Skip the queue.<br><span>Plan your visit.</span></h1>
+
+                <p class="hero-description">
+                    Request an appointment with your preferred NU Fairview office.
+                    Choose a service and schedule your visit in just a few steps.
+                </p>
+            </section>
+
+            <section class="form-card" id="requestSection">
+                <div class="form-heading">
+                    <div>
+                        <span class="section-kicker">NEW REQUEST</span>
+                        <h2>Appointment details</h2>
+                        <p>Complete the information below to prepare your request.</p>
+                    </div>
+                    <span class="required-label">* Required fields</span>
+                </div>
+
+                <form id="appointmentForm" novalidate>
+
+                    <div class="form-section">
+                        <div class="section-title">
+                            <span class="section-number">01</span>
+                            <div>
+                                <h3>Student information</h3>
+                                <p>Tell us who is requesting the appointment.</p>
+                            </div>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="field">
+                                <label for="lastName">Last name <span>*</span></label>
+                                <input type="text" id="lastName" name="lastName"
+                                       placeholder="e.g. Dela Cruz"
+                                       autocomplete="family-name" required>
+                                <small class="error-message" id="lastNameError"></small>
+                            </div>
+
+                            <div class="field">
+                                <label for="firstName">First name <span>*</span></label>
+                                <input type="text" id="firstName" name="firstName"
+                                       placeholder="e.g. Juan"
+                                       autocomplete="given-name" required>
+                                <small class="error-message" id="firstNameError"></small>
+                            </div>
+
+                            <div class="field">
+                                <label for="middleInitial">Middle initial</label>
+                                <input type="text" id="middleInitial" name="middleInitial"
+                                       placeholder="Optional"
+                                       maxlength="2" autocomplete="additional-name">
+                                <small class="field-hint">Optional</small>
+                                <small class="error-message" id="middleInitialError"></small>
+                            </div>
+
+                            <div class="field">
+                                <label for="studentNumber">Student number <span>*</span></label>
+                                <input type="text" id="studentNumber" name="studentNumber"
+                                       placeholder="Enter your student number" required>
+                                <small class="error-message" id="studentNumberError"></small>
+                            </div>
+
+                            <div class="field full-width">
+                                <label for="email">School email address <span>*</span></label>
+                                <input type="email" id="email" name="email"
+                                       placeholder="e.g. juan.delacruz@nu-fairview.edu.ph"
+                                       autocomplete="email" required>
+                                <small class="error-message" id="emailError"></small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section-divider"></div>
+
+                    <div class="form-section">
+                        <div class="section-title">
+                            <span class="section-number">02</span>
+                            <div>
+                                <h3>Office and service</h3>
+                                <p>Select the office and the service you need.</p>
+                            </div>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="field">
+                                <label for="office">Select office <span>*</span></label>
+                                <select id="office" name="office" required>
+                                    <option value="">Choose an office</option>
+                                    <option value="Registrar">Registrar</option>
+                                    <option value="Cashier">Cashier</option>
+                                    <option value="Admissions">Admissions</option>
+                                    <option value="Student Affairs">Student Affairs</option>
+                                    <option value="IT Support">IT Support</option>
+                                </select>
+                                <small class="error-message" id="officeError"></small>
+                            </div>
+
+                            <div class="field">
+                                <label for="service">Requested service <span>*</span></label>
+                                <select id="service" name="service" disabled required>
+                                    <option value="">Select an office first</option>
+                                </select>
+                                <small class="error-message" id="serviceError"></small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section-divider"></div>
+
+                    <div class="form-section">
+                        <div class="section-title">
+                            <span class="section-number">03</span>
+                            <div>
+                                <h3>Preferred schedule</h3>
+                                <p>Choose your preferred appointment date and time.</p>
+                            </div>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="field">
+                                <label for="date">Appointment date <span>*</span></label>
+                                <input type="date" id="date" name="date" required>
+                                <small class="error-message" id="dateError"></small>
+                            </div>
+
+                            <div class="field">
+                                <label for="time">Preferred time <span>*</span></label>
+                                <select id="time" name="time" required>
+                                    <option value="">Choose a time</option>
+                                    <option value="9:00 AM">9:00 AM</option>
+                                    <option value="10:00 AM">10:00 AM</option>
+                                    <option value="11:00 AM">11:00 AM</option>
+                                    <option value="1:00 PM">1:00 PM</option>
+                                    <option value="2:00 PM">2:00 PM</option>
+                                    <option value="3:00 PM">3:00 PM</option>
+                                    <option value="4:00 PM">4:00 PM</option>
+                                </select>
+                                <small class="error-message" id="timeError"></small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section-divider"></div>
+
+                    <div class="form-section">
+                        <div class="section-title">
+                            <span class="section-number">04</span>
+                            <div>
+                                <h3>Additional information</h3>
+                                <p>Share any details that may help explain your request.</p>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="concern">Additional notes</label>
+                            <textarea id="concern" name="concern" rows="4"
+                                      maxlength="500"
+                                      placeholder="Write your concern or any additional details here..."></textarea>
+                            <div class="textarea-footer">
+                                <small class="field-hint">Optional</small>
+                                <small class="field-hint"><span id="charCount">0</span>/500</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-error-summary" id="formErrorSummary" role="alert" hidden>
+                        Please review the highlighted fields and try again.
+                    </div>
+
+                    <div class="form-actions">
+                        <p>Your information will only be used for this demonstration.</p>
+                        <button type="submit" class="submit-button" id="submitButton">
+                            <span id="buttonText">Review appointment</span>
+                            <span class="button-arrow">→</span>
+                        </button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="confirmation-card" id="confirmation" hidden tabindex="-1">
+                <div class="success-icon">✓</div>
+                <span class="section-kicker">REQUEST PREPARED</span>
+                <h2>You're all set.</h2>
+                <p class="confirmation-description">
+                    Your appointment details have been prepared successfully.
+                    Remember, this prototype does not send requests to NU offices.
+                </p>
+
+                <div class="confirmation-summary">
+                    <div class="summary-heading">
+                        <h3>Appointment summary</h3>
+                        <span class="summary-status">DEMO PREVIEW</span>
+                    </div>
+                    <div id="confirmationDetails"></div>
+                </div>
+
+                <button type="button" class="submit-button secondary-button" id="resetButton">
+                    Create another request <span class="button-arrow">↻</span>
+                </button>
+            </section>
+        </main>
+
+        <footer>
+            <span>QueueLess<span class="footer-dot">.</span></span>
+            <p>National University Fairview</p>
+        </footer>
+    </div>
+</body>
+</html>
