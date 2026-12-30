@@ -1,43 +1,52 @@
 # QueueLess – NU Fairview Appointment Request
 
+A student appointment request webpage developed for National University Fairview.
+
+---
+
 ## About the Project
 
-QueueLess is a student appointment request webpage designed for National University Fairview. It allows students to enter their personal information, select a university office and service, and choose their preferred appointment date and time.
+QueueLess allows students to enter their personal information, select a university office and service, and choose their preferred appointment date and time.
 
 This project was created as part of a Web Programming laboratory activity to demonstrate the use of HTML, CSS, and JavaScript in building an interactive form.
 
-## Tools and Technologies
+## Technologies Used
 
-- HTML – webpage structure and form elements
-- CSS – layout, styling, colors, and responsiveness
-- JavaScript – form validation, dynamic service selection, and confirmation messages
-- Microsoft Paint (MS Paint) – used to create the initial wireframe sketch
-- ChatGPT – coding assistance, wireframe refinement, troubleshooting, and documentation assistance
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-202123?style=flat-square&logo=openai&logoColor=white)
 
-## Design Inspiration
+- **HTML** – Webpage structure and form elements.
+- **CSS** – Layout, styling, colors, and responsiveness.
+- **JavaScript** – Form validation, dynamic service selection, and confirmation messages.
+- **Microsoft Paint** – Initial wireframe sketch.
+- **ChatGPT** – Coding assistance, troubleshooting, and documentation.
 
-The overall design and layout were based on my own ideas and preferences, with inspiration from website design samples found online.
+## Design Process
 
-I chose a clean blue-and-white color scheme, modern typography, and organized form sections to create a simple and professional-looking student appointment portal.
+The design was based on my own ideas and preferences, with inspiration from website design samples found online.
 
-## Wireframe Design Process
+I chose a blue-and-white color scheme, modern typography, and organized form sections to create a clean and straightforward appointment portal.
 
-I created my initial wireframe sketch using Microsoft Paint (MS Paint). I arranged the main webpage elements, including the header, introduction, appointment form, and its different sections.
+### Wireframe
 
-After creating the initial sketch, I used ChatGPT to help smoothen and organize the design while keeping my original layout and ideas. This made the wireframe cleaner and easier to understand, serving as a visual guide during website development.
+The initial wireframe was created using Microsoft Paint. It outlined the main webpage components, including the header, introduction, appointment form, and its individual sections.
+
+ChatGPT was later used to help refine and organize the original sketch while maintaining the initial layout and design direction.
 
 ## Use of ChatGPT
 
-ChatGPT was used as an assistance tool during development.
+ChatGPT was used as an assistance tool throughout development for:
 
-- Code Organization: I used ChatGPT to reorganize my code and add labels and section comments so that different parts would be easier to identify, understand, and modify when necessary.
-- Code Improvements: I used ChatGPT to help improve certain parts of the code and make the overall structure easier to maintain.
-- Troubleshooting: I used ChatGPT to help identify and understand coding errors and find possible solutions.
-- Guidance: I used ChatGPT to clarify how certain HTML, CSS, and JavaScript features work and understand what was needed for specific project requirements.
-- Wireframe Refinement: I used ChatGPT to smoothen and organize my original MS Paint wireframe without changing the overall idea and layout.
-- README Documentation: I also used ChatGPT to help write and organize this README file, explain the project's purpose, and document the tools and assistance used throughout development.
+- **Code Organization** – Adding section labels and comments to make the code easier to navigate and understand.
+- **Code Improvements** – Improving selected parts of the code and its overall structure.
+- **Troubleshooting** – Identifying coding errors and exploring possible solutions.
+- **Technical Guidance** – Understanding HTML, CSS, and JavaScript features.
+- **Wireframe Refinement** – Organizing the original wireframe without changing its overall concept.
+- **Documentation** – Assisting with the writing and organization of this README.
 
-## Project Features
+## Features
 
 - Student information form
 - Dynamic office and service selection
@@ -45,3 +54,9 @@ ChatGPT was used as an assistance tool during development.
 - Form validation and error messages
 - Appointment confirmation preview
 - Responsive layout for smaller screens
+
+---
+
+<p align="center">
+  <sub>Developed as a Web Programming laboratory project at National University Fairview.</sub>
+</p>
