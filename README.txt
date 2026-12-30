@@ -1,62 +1,60 @@
-# QueueLess – NU Fairview Appointment Request
+# QueueLess — NU Fairview Appointment Request
 
-A student appointment request webpage developed for National University Fairview.
+A web-based appointment request system designed for National University Fairview students.
 
 ---
 
-## About the Project
+## Overview
 
-QueueLess allows students to enter their personal information, select a university office and service, and choose their preferred appointment date and time.
+QueueLess is a student appointment request webpage that allows users to provide their personal information, select a university office and its available services, and choose a preferred appointment date and time.
 
-This project was created as part of a Web Programming laboratory activity to demonstrate the use of HTML, CSS, and JavaScript in building an interactive form.
+Developed as part of a Web Programming laboratory activity, the project demonstrates the use of HTML, CSS, and JavaScript to create an interactive and responsive web form.
 
-## Technologies Used
+## Built With
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-202123?style=flat-square&logo=openai&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/ChatGPT-202123?style=flat-square&logo=openai&logoColor=white" />
+</p>
 
-- **HTML** – Webpage structure and form elements.
-- **CSS** – Layout, styling, colors, and responsiveness.
-- **JavaScript** – Form validation, dynamic service selection, and confirmation messages.
-- **Microsoft Paint** – Initial wireframe sketch.
-- **ChatGPT** – Coding assistance, troubleshooting, and documentation.
+| Tool | Usage |
+|---|---|
+| HTML | Page structure and form elements |
+| CSS | Styling, layout, and responsiveness |
+| JavaScript | Form validation and interactive functionality |
+| Microsoft Paint | Initial wireframe design |
+| ChatGPT | Development assistance and troubleshooting |
 
-## Design Process
+## Design & Development
 
-The design was based on my own ideas and preferences, with inspiration from website design samples found online.
+The interface was designed around a simple blue-and-white color palette, with organized form sections and modern typography to keep the appointment process straightforward.
 
-I chose a blue-and-white color scheme, modern typography, and organized form sections to create a clean and straightforward appointment portal.
+The initial layout was sketched in Microsoft Paint, covering the header, introduction, and appointment form. ChatGPT was later used to refine the wireframe while preserving the original design direction.
 
-### Wireframe
+### AI Assistance
 
-The initial wireframe was created using Microsoft Paint. It outlined the main webpage components, including the header, introduction, appointment form, and its individual sections.
+ChatGPT was used during development as a supporting tool for:
 
-ChatGPT was later used to help refine and organize the original sketch while maintaining the initial layout and design direction.
-
-## Use of ChatGPT
-
-ChatGPT was used as an assistance tool throughout development for:
-
-- **Code Organization** – Adding section labels and comments to make the code easier to navigate and understand.
-- **Code Improvements** – Improving selected parts of the code and its overall structure.
-- **Troubleshooting** – Identifying coding errors and exploring possible solutions.
-- **Technical Guidance** – Understanding HTML, CSS, and JavaScript features.
-- **Wireframe Refinement** – Organizing the original wireframe without changing its overall concept.
-- **Documentation** – Assisting with the writing and organization of this README.
+- **Code Organization** — Adding comments and section labels for easier code navigation.
+- **Code Refinement** — Improving selected sections and overall code structure.
+- **Troubleshooting** — Identifying errors and understanding possible fixes.
+- **Technical Guidance** — Clarifying HTML, CSS, and JavaScript concepts.
+- **Wireframe Improvements** — Refining the original sketch while maintaining its layout.
+- **Documentation** — Assisting with the organization and writing of this README.
 
 ## Features
 
-- Student information form
-- Dynamic office and service selection
-- Appointment date and time selection
-- Form validation and error messages
+- Student personal information form
+- University office and service selection
+- Preferred appointment date and time
+- Input validation and error handling
 - Appointment confirmation preview
-- Responsive layout for smaller screens
+- Responsive design for smaller screens
 
 ---
 
 <p align="center">
-  <sub>Developed as a Web Programming laboratory project at National University Fairview.</sub>
+  <sub>Created as a Web Programming laboratory project at National University Fairview.</sub>
 </p>
