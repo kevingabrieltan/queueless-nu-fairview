@@ -1,60 +1,53 @@
-# QueueLess — NU Fairview Appointment Request
+# QueueLess – NU Fairview Appointment Request
 
-A web-based appointment request system designed for National University Fairview students.
-
----
-
-## Overview
-
-QueueLess is a student appointment request webpage that allows users to provide their personal information, select a university office and its available services, and choose a preferred appointment date and time.
-
-Developed as part of a Web Programming laboratory activity, the project demonstrates the use of HTML, CSS, and JavaScript to create an interactive and responsive web form.
-
-## Built With
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/ChatGPT-202123?style=flat-square&logo=openai&logoColor=white" />
-</p>
-
-| Tool | Usage |
-|---|---|
-| HTML | Page structure and form elements |
-| CSS | Styling, layout, and responsiveness |
-| JavaScript | Form validation and interactive functionality |
-| Microsoft Paint | Initial wireframe design |
-| ChatGPT | Development assistance and troubleshooting |
-
-## Design & Development
-
-The interface was designed around a simple blue-and-white color palette, with organized form sections and modern typography to keep the appointment process straightforward.
-
-The initial layout was sketched in Microsoft Paint, covering the header, introduction, and appointment form. ChatGPT was later used to refine the wireframe while preserving the original design direction.
-
-### AI Assistance
-
-ChatGPT was used during development as a supporting tool for:
-
-- **Code Organization** — Adding comments and section labels for easier code navigation.
-- **Code Refinement** — Improving selected sections and overall code structure.
-- **Troubleshooting** — Identifying errors and understanding possible fixes.
-- **Technical Guidance** — Clarifying HTML, CSS, and JavaScript concepts.
-- **Wireframe Improvements** — Refining the original sketch while maintaining its layout.
-- **Documentation** — Assisting with the organization and writing of this README.
+A student appointment request webpage developed for National University Fairview. It allows students to submit their personal information, select a university office and service, and choose their preferred appointment date and time.
 
 ## Features
 
-- Student personal information form
-- University office and service selection
-- Preferred appointment date and time
-- Input validation and error handling
-- Appointment confirmation preview
-- Responsive design for smaller screens
+**Student Information**
+- Enter personal information through an appointment request form
+- Provide the necessary details for an appointment request
 
----
+**Appointment Selection**
+- Select a university office
+- Choose a service based on the selected office
+- Set a preferred appointment date and time
 
-<p align="center">
-  <sub>Created as a Web Programming laboratory project at National University Fairview.</sub>
-</p>
+**Form Validation**
+- Validate required form fields
+- Display error messages for invalid or incomplete inputs
+- Show an appointment confirmation preview
+
+**Responsive Design**
+- Organized form sections and layout
+- Supports smaller screen sizes
+
+## Tech stack
+
+HTML, CSS, and JavaScript.
+
+## Design process
+
+The initial wireframe was created using Microsoft Paint (MS Paint), outlining the header, introduction, appointment form, and its individual sections.
+
+The design was based on my own ideas and preferences, with inspiration from website design samples found online. I used a blue-and-white color scheme, modern typography, and organized form sections to keep the interface clean and straightforward.
+
+## AI assistance
+
+ChatGPT was used as a supporting tool throughout development.
+
+- Code organization and section comments
+- Refinement of selected code sections
+- Troubleshooting and understanding coding errors
+- Guidance on HTML, CSS, and JavaScript features
+- Refinement of the original wireframe
+- README documentation and content organization
+
+## Tools used
+
+- **Microsoft Paint** – Creating the initial wireframe sketch
+- **ChatGPT** – Coding assistance, wireframe refinement, troubleshooting, and documentation
+
+## Project background
+
+Created as part of a Web Programming laboratory activity at National University Fairview to demonstrate the use of HTML, CSS, and JavaScript in developing an interactive appointment request webpage.
